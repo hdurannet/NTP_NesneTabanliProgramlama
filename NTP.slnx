@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/NTP.Application/NTP.Application.csproj" />
+    <Project Path="Core/NTP.Domain/NTP.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Infrastructure/NTP.Infrastructure/NTP.Infrastructure.csproj" />
+    <Project Path="Infrastructure/NTP.Persistance/NTP.Persistance.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="Presentation/NTP.API/NTP.API.csproj" />
+  </Folder>
+</Solution>
